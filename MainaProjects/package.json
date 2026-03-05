@@ -1,0 +1,25 @@
+{
+  "name": "mainaprojects",
+  "version": "1.0.0",
+  "description": "practice-project",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/DeveloperMichael001/PracticeMakesPerfect.git).git"
+  },
+  "author": "Michael",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/DeveloperMichael001/PracticeMakesPerfect.git)/issues"
+  },
+  "homepage": "https://github.com/DeveloperMichael001/PracticeMakesPerfect.git)#readme",
+  "dependencies": {
+    "express-rate-limit": "^8.2.1",
+    "helmet": "^8.1.0",
+    "morgan": "^1.10.1",
+    "nodemon": "^3.1.14"
+  }
+}
